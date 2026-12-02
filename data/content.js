@@ -8,6 +8,8 @@ export const site = {
   initials: "RK",
   role: "Software Engineer in Test",
   location: "Ottawa, Canada",
+  // Recruiter feedback (Dec 2026): state clearance eligibility up front to open more roles.
+  clearance: "Eligible for security clearance",
   email: "rupinder88uiet@gmail.com",
   linkedin: "https://www.linkedin.com/in/rupinderkkaur",
   // Add ONLY a real, publicly accessible personal account or resume URL.

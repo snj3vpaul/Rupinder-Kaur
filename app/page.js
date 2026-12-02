@@ -97,7 +97,7 @@ export default function Home() {
           <div className="hf-cell hf-cta">
             <a href="#work" className="button button-solid">Explore my work <Arrow diagonal /></a>
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="button button-line">LinkedIn <Arrow diagonal /></a>
-            <p className="hf-location"><span className="status-led" /> {site.location} · open to conversations</p>
+            <p className="hf-location"><span className="status-led" /> {site.location} · {site.clearance} · open to conversations</p>
           </div>
         </div>
       </section>
@@ -197,11 +197,11 @@ export default function Home() {
         <div className="shell contact-inner">
           <div className="contact-head"><span>05 / CONTACT</span><span>GOOD WORK STARTS WITH A CONVERSATION</span></div>
           <h2 id="contact-title" className="reveal">Have something worth <em>testing?</em></h2>
-          <p className="contact-description">I&apos;m interested in thoughtful conversations about test automation, software quality and the engineering behind dependable products.</p>
+          <p className="contact-description">I&apos;m interested in thoughtful conversations about test automation, software quality and the engineering behind dependable products. I&apos;m also eligible for security clearance.</p>
           <div className="contact-actions"><a className="button button-solid button-invert" href={`mailto:${site.email}`}>Start a conversation <Arrow diagonal /></a><a className="button button-line button-line-invert" href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <Arrow diagonal /></a>
             {site.resume && <a className="button button-line button-line-invert" href={site.resume} target="_blank" rel="noopener noreferrer">Résumé <Arrow diagonal /></a>}
           </div>
-          <div className="contact-footer"><CopyEmail email={site.email} /><span>{site.location}</span></div>
+          <div className="contact-footer"><CopyEmail email={site.email} /><span>{site.location} · {site.clearance}</span></div>
         </div>
       </section>
     </main>

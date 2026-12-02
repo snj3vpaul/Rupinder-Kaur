@@ -22,7 +22,7 @@ export default function OpengraphImage() {
           </div>
           <div style={{ display: "flex", flexDirection: "column", fontSize: 24, color: "#2b2b28" }}>
             <span style={{ fontSize: 30, color: "#0b0b0b" }}>{site.name}</span>
-            <span>{`${site.role} · ${site.location}`}</span>
+            <span>{`${site.role} · ${site.location} · ${site.clearance}`}</span>
           </div>
         </div>
         <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", background: "#0b0b0b", padding: 40, position: "relative" }}>
