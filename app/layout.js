@@ -7,7 +7,7 @@ import { site } from "@/data/content";
 export const metadata = {
   metadataBase: new URL(site.url),
   title: { default: "Rupinder Kaur | Software Engineer in Test", template: "%s | Rupinder Kaur" },
-  description: "Rupinder Kaur is an Ottawa-based Software Engineer in Test who finds the issues others overlook and stays with them until they are fixed: test automation, performance, CI/CD and systems modernization.",
+  description: "Rupinder Kaur is an Ottawa-based Software Engineer in Test who finds the issues others overlook and stays with them until they are fixed: test automation, performance, CI/CD and systems modernization. Eligible for security clearance.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website", locale: "en_CA", url: site.url,
