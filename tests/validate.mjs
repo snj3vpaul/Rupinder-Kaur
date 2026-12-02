@@ -16,6 +16,7 @@ assert.match(page, /<details className="mobile-nav">/);
 assert.match(page, /aria-label="Primary navigation"/);
 assert.match(page, /application\/ld\+json/);
 assert.match(page, /className="hero-masthead"/);
+assert.match(page, /className="clearance-badge"/, "Security clearance eligibility must stay prominent in the hero");
 assert.match(page, /className="method-grid"/);
 assert.ok(!page.includes('className="hero-art"'), "Boxed hero art should not return");
 assert.match(css, /\.method-note\s*\{/);

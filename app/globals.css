@@ -134,7 +134,7 @@ h1, h2, h3 { text-wrap: balance; color: var(--ink); }
 
 /* ---------- Hero: bordered frame ---------- */
 .hero { padding: 84px 20px 20px; }
-.hero-frame { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: 64px minmax(540px, calc(100svh - 330px)) 168px; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.hero-frame { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: 64px minmax(max(540px, calc(100svh - 330px)), auto) 168px; gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .hf-cell { background: var(--paper); min-width: 0; position: relative; }
 .hf-tag { grid-column: span 3; display: flex; align-items: center; padding: 0 18px; }
 .pill { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 999px; background: var(--ink); color: var(--paper); font: 600 11px var(--display); letter-spacing: .04em; }
@@ -150,6 +150,16 @@ h1, h2, h3 { text-wrap: balance; color: var(--ink); }
 .hero h1 { font-family: var(--display); font-weight: 500; font-stretch: 100%; text-transform: uppercase; font-size: clamp(46px, 6.3vw, 112px); line-height: .92; letter-spacing: -.02em; color: var(--ink); }
 .hl { display: block; animation: rise .9s calc(var(--intro) + .15s + var(--d) * .11s) var(--ease-out) both; }
 .hero-sub { max-width: 36ch; font-size: clamp(15px, 1.35vw, 19px); line-height: 1.5; color: var(--ink-2); text-transform: uppercase; letter-spacing: .01em; animation: rise .9s calc(var(--intro) + .5s) var(--ease-out) both; }
+
+/* Clearance eligibility: a passed check, so it uses the pass colour. Text stays in ink for contrast. */
+.clearance-badge { display: flex; align-items: center; gap: clamp(14px, 1.6vw, 22px); align-self: flex-start; max-width: 100%; padding: clamp(14px, 1.4vw, 20px) clamp(18px, 2vw, 28px) clamp(14px, 1.4vw, 20px) clamp(14px, 1.6vw, 22px); border: 2px solid var(--pass); border-left-width: 8px; border-radius: 4px; background: rgba(10,207,131,.12); box-shadow: 0 0 0 6px rgba(10,207,131,.08); animation: rise .9s calc(var(--intro) + .7s) var(--ease-out) both; }
+.clearance-icon { flex: none; width: clamp(38px, 3.6vw, 56px); height: auto; }
+.clearance-shield { fill: var(--pass); }
+.clearance-check { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.clearance-text { display: flex; flex-direction: column; gap: 6px; }
+.clearance-label { font: 600 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--pass-ink); }
+:root:not([data-theme="dark"]) .clearance-label { color: #055c3b; } /* 6.3:1 on the green tint */
+.clearance-title { font-family: var(--display); font-weight: 700; font-stretch: 88%; text-transform: uppercase; font-size: clamp(22px, 2.6vw, 42px); line-height: 1; letter-spacing: -.01em; color: var(--ink); }
 
 /* Lint annotation: issue found (red squiggle) → fixed (green line). */
 .lint { position: relative; display: inline-block; }

@@ -89,6 +89,10 @@ export default function Home() {
               </h1>
             </div>
             <p className="hero-sub">I&apos;m Rupinder Kaur, a Software Engineer in Test. I hunt the quiet defects: the edge case, the drifted pixel, the slow query. Then I stay with them until they&apos;re fixed.</p>
+            <div className="clearance-badge">
+              <svg className="clearance-icon" viewBox="0 0 48 56" aria-hidden="true"><path className="clearance-shield" d="M24 2 L45 10 V27 C45 41 36 50 24 54 C12 50 3 41 3 27 V10 Z" /><path className="clearance-check" d="M14 28 L21 35 L34 20" /></svg>
+              <p className="clearance-text"><span className="clearance-label">Clearance check · Pass</span><strong className="clearance-title">{site.clearance}</strong></p>
+            </div>
           </div>
           <div className="hf-cell hero-visual"><HeroScan /></div>
 
@@ -97,7 +101,7 @@ export default function Home() {
           <div className="hf-cell hf-cta">
             <a href="#work" className="button button-solid">Explore my work <Arrow diagonal /></a>
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="button button-line">LinkedIn <Arrow diagonal /></a>
-            <p className="hf-location"><span className="status-led" /> {site.location} · {site.clearance} · open to conversations</p>
+            <p className="hf-location"><span className="status-led" /> {site.location} · open to conversations</p>
           </div>
         </div>
       </section>
