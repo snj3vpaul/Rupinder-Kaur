@@ -1,6 +1,7 @@
 import "@fontsource-variable/archivo/wdth.css";
 import "@fontsource-variable/jetbrains-mono/index.css";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { site } from "@/data/content";
 
 export const metadata = {
@@ -28,7 +29,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: bootScript }} /></head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
