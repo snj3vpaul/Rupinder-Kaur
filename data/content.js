@@ -6,7 +6,7 @@
 export const site = {
   name: "Rupinder Kaur",
   initials: "RK",
-  role: "Software Engineer in Test",
+  role: "Software Developer in Test",
   location: "Ottawa, Canada",
   // Recruiter feedback (Dec 2026): state clearance eligibility up front to open more roles.
   clearance: "Eligible for security clearance",
@@ -63,7 +63,7 @@ export const capabilities = [
 ];
 
 export const experience = [
-  { role: "Software Engineer in Test", company: "JSI", period: "Sep 2025 — Nov 2026", location: "Ottawa, ON", highlights: [
+  { role: "Software Developer in Test", company: "JSI", period: "Sep 2025 — Nov 2026", location: "Ottawa, ON", highlights: [
     "Developed and maintained automated test frameworks supporting application, regression and integration testing, improving test coverage and software quality.",
     "Contributed to CI/CD modernization by implementing build automation and migrating workflows from legacy Jenkins/Ruby-based pipelines to GitHub Actions and Nuke.",
     "Designed and executed load, stress and spike tests using k6, analyzing performance metrics and test reports through Grafana dashboards to identify potential bottlenecks.",

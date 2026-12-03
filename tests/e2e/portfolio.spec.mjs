@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { toolbelt } from "../../data/content.js";
 
 const SECTIONS = ["expertise", "work", "experience", "about", "contact"];
 const isMobile = testInfo => testInfo.project.name === "mobile";
@@ -155,7 +156,7 @@ test.describe("interactions", () => {
     await page.waitForTimeout(600);
     const b = await track.evaluate(el => el.style.transform);
     expect(a).not.toEqual(b);
-    await expect(page.locator(".marquee ul.visually-hidden li")).toHaveCount(15);
+    await expect(page.locator(".marquee ul.visually-hidden li")).toHaveCount(toolbelt.length);
   });
 
   test("metrics count up and finish verified with a source", async ({ page }) => {
