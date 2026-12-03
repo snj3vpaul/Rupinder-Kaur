@@ -85,7 +85,7 @@ h1, h2, h3 { text-wrap: balance; color: var(--ink); }
 @keyframes loader-out { to { transform: translateY(-100%); visibility: hidden; pointer-events: none; } }
 .loader-mark { width: min(300px, 62vw); overflow: visible; }
 .loader-mark path { fill: none; stroke: #0b0b0b; stroke-width: 20; stroke-linejoin: miter; stroke-dasharray: 1; stroke-dashoffset: -1; animation: draw-reverse .34s calc(.15s + var(--s) * .3s) cubic-bezier(.6, 0, .3, 1) forwards; }
-.loader-dot { fill: var(--select); transform-box: fill-box; transform-origin: center; transform: scale(0); animation: dot-pop .45s 2.0s cubic-bezier(.3, 1.6, .5, 1) forwards; }
+.loader-dot { fill: var(--select); transform-box: fill-box; transform-origin: center; transform: scale(0); animation: dot-pop .45s 2.0s cubic-bezier(.22, 1, .36, 1) forwards; }
 .loader-handle { fill: var(--select); opacity: 0; animation: fade .2s 2.15s forwards; }
 @keyframes dot-pop { to { transform: scale(1); } }
 .loader-status { display: grid; grid-template-columns: auto 160px auto; align-items: center; gap: 14px; font: 500 10px var(--mono); letter-spacing: .14em; color: #5a5a54; }
@@ -152,7 +152,7 @@ h1, h2, h3 { text-wrap: balance; color: var(--ink); }
 .hero-sub { max-width: 36ch; font-size: clamp(15px, 1.35vw, 19px); line-height: 1.5; color: var(--ink-2); text-transform: uppercase; letter-spacing: .01em; animation: rise .9s calc(var(--intro) + .5s) var(--ease-out) both; }
 
 /* Clearance eligibility: a passed check, so it uses the pass colour. Text stays in ink for contrast. */
-.clearance-badge { display: flex; align-items: center; gap: clamp(14px, 1.6vw, 22px); align-self: flex-start; max-width: 100%; padding: clamp(14px, 1.4vw, 20px) clamp(18px, 2vw, 28px) clamp(14px, 1.4vw, 20px) clamp(14px, 1.6vw, 22px); border: 2px solid var(--pass); border-left-width: 8px; border-radius: 4px; background: rgba(10,207,131,.12); box-shadow: 0 0 0 6px rgba(10,207,131,.08); animation: rise .9s calc(var(--intro) + .7s) var(--ease-out) both; }
+.clearance-badge { display: flex; align-items: center; gap: clamp(14px, 1.6vw, 22px); align-self: flex-start; max-width: 100%; padding: clamp(14px, 1.4vw, 20px) clamp(18px, 2vw, 28px) clamp(14px, 1.4vw, 20px) clamp(14px, 1.6vw, 22px); border: 2px solid var(--pass); border-radius: 4px; background: rgba(10,207,131,.12); box-shadow: 0 0 0 6px rgba(10,207,131,.08); animation: rise .9s calc(var(--intro) + .7s) var(--ease-out) both; }
 .clearance-icon { flex: none; width: clamp(38px, 3.6vw, 56px); height: auto; }
 .clearance-shield { fill: var(--pass); }
 .clearance-check { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
