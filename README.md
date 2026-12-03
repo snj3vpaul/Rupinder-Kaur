@@ -1,6 +1,6 @@
 # Rupinder Kaur — Portfolio
 
-Personal site for an Ottawa-based Software Engineer in Test. Built with **Next.js 14** (App Router), deployed on **Vercel**.
+Personal site for an Ottawa-based Software Developer in Test. Built with **Next.js 14** (App Router), deployed on **Vercel**.
 No UI or animation libraries: motion is CSS-first with one small client component.
 
 ## Run locally

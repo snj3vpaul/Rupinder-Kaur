@@ -6,13 +6,13 @@ import { site } from "@/data/content";
 
 export const metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "Rupinder Kaur | Software Engineer in Test", template: "%s | Rupinder Kaur" },
-  description: "Rupinder Kaur is an Ottawa-based Software Engineer in Test who finds the issues others overlook and stays with them until they are fixed: test automation, performance, CI/CD and systems modernization. Eligible for security clearance.",
+  title: { default: "Rupinder Kaur | Software Developer in Test", template: "%s | Rupinder Kaur" },
+  description: "Rupinder Kaur is an Ottawa-based Software Developer in Test who finds the issues others overlook and stays with them until they are fixed: test automation, performance, CI/CD and systems modernization. Eligible for security clearance.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website", locale: "en_CA", url: site.url,
     title: "Rupinder Kaur: finding what everyone else overlooks",
-    description: "Software Engineer in Test. Automation, performance and the quiet defects that slip past everyone else.",
+    description: "Software Developer in Test. Automation, performance and the quiet defects that slip past everyone else.",
     siteName: "Rupinder Kaur"
   },
   twitter: { card: "summary_large_image" },
