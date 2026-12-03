@@ -39,31 +39,36 @@ export const projects = [
     number: "02", category: "Test automation", title: "Making end-to-end checks repeatable",
     overview: "Creating frontend test coverage and connecting automated validation with development workflows.",
     challenge: "Teams need regression feedback they can repeat as features and dependencies evolve.",
-    contribution: "Worked with Playwright and Protractor for end-to-end scenarios, alongside Azure DevOps CI/CD delivery processes.",
+    contribution: "Worked with Playwright and Protractor for end-to-end scenarios, built and maintained automated test frameworks for regression and integration testing, and helped migrate legacy Jenkins/Ruby pipelines to GitHub Actions and Nuke.",
     focus: "Critical journeys · Automation maintainability · CI/CD feedback",
-    tools: ["Playwright", "Protractor", "JavaScript", "CI/CD"],
+    tools: ["Playwright", "Protractor", "GitHub Actions", "Nuke"],
     theme: "ochre"
   },
   {
     number: "03", category: "Performance & reliability", title: "Looking beyond functional correctness",
     overview: "Using performance tests and system resource analysis to spot potential bottlenecks.",
     challenge: "Passing a functional check is not enough if a system slows or becomes unstable under load.",
-    contribution: "Used k6 and JMeter for performance testing and examined CPU and memory behaviour to understand reliability risks.",
+    contribution: "Designed and ran load, stress and spike tests with k6 and JMeter, read the results in Grafana dashboards, and examined CPU and memory behaviour to find bottlenecks.",
     focus: "Load behaviour · Resource profiling · Early risk discovery",
-    tools: ["k6", "JMeter", "CPU / Memory", "Azure DevOps"],
+    tools: ["k6", "JMeter", "Grafana", "CPU / Memory"],
     theme: "sage"
   }
 ];
 
 export const capabilities = [
   { number: "A", title: "Automation & test design", description: "Functional coverage built around real user paths and product requirements.", tools: ["Playwright", "Protractor", "Postman", "API testing", "End-to-end testing"] },
-  { number: "B", title: "Performance thinking", description: "Understand how a system behaves when demand and resource constraints change.", tools: ["k6", "JMeter", "CPU profiling", "Memory profiling"] },
+  { number: "B", title: "Performance thinking", description: "Understand how a system behaves when demand and resource constraints change.", tools: ["k6", "JMeter", "Grafana", "Load / stress / spike testing", "CPU profiling", "Memory profiling"] },
   { number: "C", title: "Engineering fluency", description: "Bridge testing and implementation in modern and legacy technology environments.", tools: ["C#", "JavaScript", "Angular", "SQL", "COBOL migration"] },
-  { number: "D", title: "Delivery collaboration", description: "Work within iterative teams and make test feedback part of the release process.", tools: ["Azure DevOps", "CI/CD", "AWS", "Agile / Scrum"] },
+  { number: "D", title: "Delivery collaboration", description: "Work within iterative teams and make test feedback part of the release process.", tools: ["Azure DevOps", "GitHub Actions", "Nuke", "Jenkins", "AWS", "Agile / Scrum"] },
 ];
 
 export const experience = [
-  { role: "Software Engineer in Test", company: "JSI", period: "Sep 2025 — Present", location: "Ottawa, ON", highlights: [] },
+  { role: "Software Engineer in Test", company: "JSI", period: "Sep 2025 — Nov 2026", location: "Ottawa, ON", highlights: [
+    "Developed and maintained automated test frameworks supporting application, regression and integration testing, improving test coverage and software quality.",
+    "Contributed to CI/CD modernization by implementing build automation and migrating workflows from legacy Jenkins/Ruby-based pipelines to GitHub Actions and Nuke.",
+    "Designed and executed load, stress and spike tests using k6, analyzing performance metrics and test reports through Grafana dashboards to identify potential bottlenecks.",
+    "Investigated software defects, performed root-cause analysis and collaborated with cross-functional engineering teams to improve application reliability and release quality."
+  ] },
   { role: "Software Test Engineer", company: "Core Migration", period: "Sep 2024 — Sep 2025", location: "Greater Ottawa, ON", highlights: [
     "Mapped requirements into test coverage and test plans.",
     "Executed manual and automated checks; reproduced and verified defects.",
@@ -108,7 +113,11 @@ export const toolbelt = [
   { name: "Postman", kind: "API" },
   { name: "k6", kind: "PERF" },
   { name: "JMeter", kind: "PERF" },
+  { name: "Grafana", kind: "PERF" },
   { name: "Azure DevOps", kind: "CI/CD" },
+  { name: "GitHub Actions", kind: "CI/CD" },
+  { name: "Nuke", kind: "BUILD" },
+  { name: "Jenkins", kind: "CI/CD" },
   { name: "AWS", kind: "CLOUD" },
   { name: "C#", kind: "LANG" },
   { name: "JavaScript", kind: "LANG" },
@@ -126,9 +135,9 @@ export const toolbelt = [
  * Rupinder: fill in the null ones with real numbers and their source to publish them.
  */
 export const metrics = [
-  { value: 4, suffix: "+", label: "Years in software testing", source: "Experience timeline, Dec 2021 to present" },
+  { value: 4, suffix: "+", label: "Years in software testing", source: "Experience timeline, Dec 2021 to Nov 2026" },
   { value: 4, suffix: "", label: "Teams shipped quality for", source: "Experience timeline" },
-  { value: 15, suffix: "", label: "Tools in the toolkit", source: "Toolbelt list" },
+  { value: 19, suffix: "", label: "Tools in the toolkit", source: "Toolbelt list" },
   { value: 5, suffix: "", label: "Certifications earned", source: "Certifications list" },
   { value: null, suffix: "+", label: "Test cases authored", source: "" },
   { value: null, suffix: "+", label: "Defects logged and verified", source: "" },

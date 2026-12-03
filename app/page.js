@@ -169,7 +169,7 @@ export default function Home() {
         <div className="shell">
           <SectionHead id="experience-title" index="03" layer="Experience" title="A path shaped by" italic="curiosity." description="From software development and modernization to a growing focus on reliable product experiences." />
           <div className="timeline">
-            {experience.map((role, i) => <article className={`role reveal${i === 0 ? " role-current" : ""}`} key={`${role.company}-${role.period}`}>
+            {experience.map((role, i) => <article className={`role reveal${/Present/.test(role.period) ? " role-current" : ""}`} key={`${role.company}-${role.period}`}>
               <div className="role-index"><span className="role-dot" /><span>0{i + 1}</span></div>
               <div className="role-main"><h3>{role.role}</h3><p className="role-company">{role.company}</p>
                 {role.highlights.length > 0 && <ul className="role-highlights">{role.highlights.map(item => <li key={item}>{item}</li>)}</ul>}
