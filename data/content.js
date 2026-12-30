@@ -63,7 +63,7 @@ export const capabilities = [
 ];
 
 export const experience = [
-  { role: "Software Developer in Test", company: "JSI", period: "Sep 2025 — Nov 2026", location: "Ottawa, ON", highlights: [
+  { role: "Software Developer in Test", company: "JSI", period: "Sep 2025 — Dec 2026", location: "Ottawa, ON", highlights: [
     "Developed and maintained automated test frameworks supporting application, regression and integration testing, improving test coverage and software quality.",
     "Contributed to CI/CD modernization by implementing build automation and migrating workflows from legacy Jenkins/Ruby-based pipelines to GitHub Actions and Nuke.",
     "Designed and executed load, stress and spike tests using k6, analyzing performance metrics and test reports through Grafana dashboards to identify potential bottlenecks.",
@@ -137,7 +137,7 @@ export const toolbelt = [
  * Rupinder: fill in the null ones with real numbers and their source to publish them.
  */
 export const metrics = [
-  { value: 4, suffix: "+", label: "Years in software testing", source: "Experience timeline, Dec 2021 to Nov 2026" },
+  { value: 4, suffix: "+", label: "Years in software testing", source: "Experience timeline, Dec 2021 to Dec 2026" },
   { value: 4, suffix: "", label: "Teams shipped quality for", source: "Experience timeline" },
   { value: 19, suffix: "", label: "Tools in the toolkit", source: "Toolbelt list" },
   { value: certifications.length, suffix: "", label: "Certifications earned", source: "Certifications list" },
