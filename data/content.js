@@ -88,6 +88,8 @@ export const education = [
 ];
 
 export const certifications = [
+  "ISTQB Certified Tester Foundation Level (CTFL) · ASTQB · Dec 2026",
+  "AT*SQA Performance Testing Micro-Credential · Dec 2026",
   "AWS Certified Cloud Practitioner",
   "Microsoft Certified: M365 Fundamentals",
   "CCSK v5",
@@ -138,7 +140,7 @@ export const metrics = [
   { value: 4, suffix: "+", label: "Years in software testing", source: "Experience timeline, Dec 2021 to Nov 2026" },
   { value: 4, suffix: "", label: "Teams shipped quality for", source: "Experience timeline" },
   { value: 19, suffix: "", label: "Tools in the toolkit", source: "Toolbelt list" },
-  { value: 5, suffix: "", label: "Certifications earned", source: "Certifications list" },
+  { value: certifications.length, suffix: "", label: "Certifications earned", source: "Certifications list" },
   { value: null, suffix: "+", label: "Test cases authored", source: "" },
   { value: null, suffix: "+", label: "Defects logged and verified", source: "" },
 ];
